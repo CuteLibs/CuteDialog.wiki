@@ -26,9 +26,9 @@
 | `setCloseIcon` |  set Close Icon   | `int` res  |
 | `setCloseIconColor` |   set Close Icon Color  |  `String` Hex Color |
 | `setCloseIconSize` |    set Close Icon Size    | `int` dp  |
-| `setPositiveButtonColor` |        |   |
-| `setPositiveButtonRadius` |        |   |
-| `setPositiveButtonBorderColor` |        |   |
+| `setPositiveButtonColor` |  set Positive Button Background Color  |  `String` Hex Color |
+| `setPositiveButtonRadius` |  set Positive Button Corner Radius |  `int` dp |
+| `setPositiveButtonBorderColor` |  set Positive Button Border Color | `String` Hex Color |
 | `setPositiveButtonBorderWidth` |        |   |
 | `setPositiveButtonTextColor` |        |   |
 | `setPositiveButtonTextSize` |        |   |
