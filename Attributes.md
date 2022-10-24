@@ -3,38 +3,38 @@
 
 #### Attributes
 
-| Keyword | Values | 
-|---------|--------|
-| `withIcon` | using icon as header      |
-| `withImage` |  using image as header     |
-| `withAnim` |  using animation as header   |
-| `setIcon` |  set Icon   |
-| `setImage` |  set Image      |
-| `setAnimation` |     set Animation   |
-| `setTitle` |  set Title      |
-| `setTitleTextSize` |    set Title Text Size    |
-| `setTitleTextColor` |    set Title Text Color    |
-| `setTitleTextStyle` |     set Title Text Style   |
-| `setDescription` |     set Descriptin   |
-| `setDescriptionTextColor` |    set Description Text Color    |
-| `setDescriptionTextSize` |        |
-| `setDescriptionTextStyle` |        |
-| `setPositiveButtonText` |        |
-| `setNegativeButtonText` |        |
-| `setCloseIconListener` |        |
-| `setCloseIcon` |        |
-| `setCloseIconColor` |        |
-| `setCloseIconSize` |        |
-| `setPositiveButtonColor` |        |
-| `setPositiveButtonRadius` |        |
-| `setPositiveButtonBorderColor` |        |
-| `setPositiveButtonBorderWidth` |        |
-| `setPositiveButtonTextColor` |        |
-| `setPositiveButtonTextSize` |        |
-| `setPositiveButtonTextStyle` |        |
-| `setNegativeButtonColor` |        |
-| `setNegativeButtonRadius` |        |
-| `setNegativeButtonBorderColor` |        |
+| Keyword | Description | Values | 
+|---------|--------|------------|
+| `withIcon` | using icon as header  |   |
+| `withImage` |  using image as header     |   |
+| `withAnim` |  using animation as header   |   |
+| `setIcon` |  set Icon   |   |
+| `setImage` |  set Image      |   |
+| `setAnimation` |     set Animation   |   |
+| `setTitle` |  set Title      |   |
+| `setTitleTextSize` |    set Title Text Size    |   |
+| `setTitleTextColor` |    set Title Text Color    |   |
+| `setTitleTextStyle` |     set Title Text Style   |   |
+| `setDescription` |     set Descriptin   |   |
+| `setDescriptionTextColor` |    set Description Text Color    |   |
+| `setDescriptionTextSize` |        |   |
+| `setDescriptionTextStyle` |        |   |
+| `setPositiveButtonText` |        |   |
+| `setNegativeButtonText` |        |   |
+| `setCloseIconListener` |        |   |
+| `setCloseIcon` |        |   |
+| `setCloseIconColor` |        |   |
+| `setCloseIconSize` |        |   |
+| `setPositiveButtonColor` |        |   |
+| `setPositiveButtonRadius` |        |   |
+| `setPositiveButtonBorderColor` |        |   |
+| `setPositiveButtonBorderWidth` |        |   |
+| `setPositiveButtonTextColor` |        |   |
+| `setPositiveButtonTextSize` |        |   |
+| `setPositiveButtonTextStyle` |        |   |
+| `setNegativeButtonColor` |        |   |
+| `setNegativeButtonRadius` |        |   |
+| `setNegativeButtonBorderColor` |        |   |
 | `setNegativeButtonBorderWidth` |        |
 | `setNegativeButtonTextColor` |        |
 | `setNegativeButtonTextSize` |        |
