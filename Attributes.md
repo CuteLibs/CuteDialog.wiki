@@ -3,11 +3,12 @@
 
 #### Attributes
  
+   
 | Keyword | Description | Values | 
 |---------|--------|------------|
 | `withIcon` | using icon as header  | `Context`  |
 | `withImage` |  using image as header     |  `Context` |
-| `withAnim` |  using animation as header   | `Context`  |
+| `withAnimation` |  using animation as header   | `Context`  |
 | `setIcon` |  set Icon   | `int` res  |
 | `setImage` |  set Image      |  `int` res |
 | `setAnimation` |     set Animation   | `int` res  |
@@ -21,10 +22,10 @@
 | `setDescriptionTextStyle` |     set Description Text Style   | `int`  STYLE_BOLD etc. |
 | `setPositiveButtonText` |  set Positive Button Text and `OnClickListener`  | `String` `View.OnClickListener`  |
 | `setNegativeButtonText` |  set Negative Button Text and `OnClickListener`  | `String` `View.OnClickListener`  |
-| `setCloseIconListener` |        |   |
-| `setCloseIcon` |        |   |
-| `setCloseIconColor` |        |   |
-| `setCloseIconSize` |        |   |
+| `setCloseIconListener` |   set `OnClickListener`  |  `View.OnClickListener`  |
+| `setCloseIcon` |  set Close Icon   | `int` res  |
+| `setCloseIconColor` |   set Close Icon Color  |  `String` Hex Color |
+| `setCloseIconSize` |    set Close Icon Size    | `int` dp  |
 | `setPositiveButtonColor` |        |   |
 | `setPositiveButtonRadius` |        |   |
 | `setPositiveButtonBorderColor` |        |   |
@@ -51,6 +52,7 @@
 | `hideTitle` |        |
 | `hideCloseIcon` |        |
 | `show()` |        |
+
 
 
 
