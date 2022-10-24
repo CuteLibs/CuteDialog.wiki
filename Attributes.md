@@ -2,25 +2,25 @@
 
 
 #### Attributes
-
+ 
 | Keyword | Description | Values | 
 |---------|--------|------------|
-| `withIcon` | using icon as header  |   |
-| `withImage` |  using image as header     |   |
-| `withAnim` |  using animation as header   |   |
-| `setIcon` |  set Icon   |   |
-| `setImage` |  set Image      |   |
-| `setAnimation` |     set Animation   |   |
-| `setTitle` |  set Title      |   |
-| `setTitleTextSize` |    set Title Text Size    |   |
-| `setTitleTextColor` |    set Title Text Color    |   |
-| `setTitleTextStyle` |     set Title Text Style   |   |
-| `setDescription` |     set Descriptin   |   |
-| `setDescriptionTextColor` |    set Description Text Color    |   |
-| `setDescriptionTextSize` |        |   |
-| `setDescriptionTextStyle` |        |   |
-| `setPositiveButtonText` |        |   |
-| `setNegativeButtonText` |        |   |
+| `withIcon` | using icon as header  | `Context`  |
+| `withImage` |  using image as header     |  `Context` |
+| `withAnim` |  using animation as header   | `Context`  |
+| `setIcon` |  set Icon   | `int` res  |
+| `setImage` |  set Image      |  `int` res |
+| `setAnimation` |     set Animation   | `int` res  |
+| `setTitle` |  set Title      | `String`  |
+| `setTitleTextSize` |    set Title Text Size    | `int` sp  |
+| `setTitleTextColor` |    set Title Text Color    |  `String` Hex Color |
+| `setTitleTextStyle` |     set Title Text Style   | `int`  STYLE_BOLD etc. |
+| `setDescription` |     set Descriptin   |  `String` |
+| `setDescriptionTextColor` |    set Description Text Color  |  `String` Hex Color |
+| `setDescriptionTextSize` |    set Description Text Size    | `int` sp  |
+| `setDescriptionTextStyle` |     set Description Text Style   | `int`  STYLE_BOLD etc. |
+| `setPositiveButtonText` |  set Positive Button Text and `OnClickListener`  | `String` `View.OnClickListener`  |
+| `setNegativeButtonText` |  set Negative Button Text and `OnClickListener`  | `String` `View.OnClickListener`  |
 | `setCloseIconListener` |        |   |
 | `setCloseIcon` |        |   |
 | `setCloseIconColor` |        |   |
@@ -51,6 +51,7 @@
 | `hideTitle` |        |
 | `hideCloseIcon` |        |
 | `show()` |        |
+
 
 
 
