@@ -1,5 +1,6 @@
 # Attributes
 
+![customizations](https://github.com/CuteLibs/CuteDialog/blob/master/files/details.jpg)
 
 #### Attributes
  
@@ -32,7 +33,7 @@
 | `setPositiveButtonBorderWidth` |   set Positive Button Border Width     |  `int` dp |
 | `setPositiveButtonTextColor` |    set Positive Button Text Color     |  `String` Hex Color |
 | `setPositiveButtonTextSize` |    set Positive Button Text Size    |   `int` sp |
-| `setPositiveButtonTextStyle` |        |   |
+| `setPositiveButtonTextStyle` |   set Positive Button Text Style     | 'STYLE_BOLD', 'STYLE_ITALIC' etc See [Enums](#enums)  |
 | `setNegativeButtonColor` |        |   |
 | `setNegativeButtonRadius` |        |   |
 | `setNegativeButtonBorderColor` |        |   |
