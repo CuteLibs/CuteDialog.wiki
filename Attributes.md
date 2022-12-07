@@ -29,9 +29,9 @@
 | `setPositiveButtonColor` |  set Positive Button Background Color  |  `String` Hex Color |
 | `setPositiveButtonRadius` |  set Positive Button Corner Radius |  `int` dp |
 | `setPositiveButtonBorderColor` |  set Positive Button Border Color | `String` Hex Color |
-| `setPositiveButtonBorderWidth` |        |   |
-| `setPositiveButtonTextColor` |        |   |
-| `setPositiveButtonTextSize` |        |   |
+| `setPositiveButtonBorderWidth` |   set Positive Button Border Width     |  `int` dp |
+| `setPositiveButtonTextColor` |    set Positive Button Text Color     |  `String` Hex Color |
+| `setPositiveButtonTextSize` |    set Positive Button Text Size    |   `int` sp |
 | `setPositiveButtonTextStyle` |        |   |
 | `setNegativeButtonColor` |        |   |
 | `setNegativeButtonRadius` |        |   |
