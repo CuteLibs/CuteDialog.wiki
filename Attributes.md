@@ -34,25 +34,25 @@
 | `setPositiveButtonTextColor` |    set Positive Button Text Color     |  `String` Hex Color |
 | `setPositiveButtonTextSize` |    set Positive Button Text Size    |   `int` sp |
 | `setPositiveButtonTextStyle` |   set Positive Button Text Style     | 'STYLE_BOLD', 'STYLE_ITALIC' etc See [Enums](#enums)  |
-| `setNegativeButtonColor` |        |   |
-| `setNegativeButtonRadius` |        |   |
-| `setNegativeButtonBorderColor` |        |   |
-| `setNegativeButtonBorderWidth` |        |
-| `setNegativeButtonTextColor` |        |
-| `setNegativeButtonTextSize` |        |
-| `setNegativeButtonTextStyle` |        |
-| `setDialogBackgroundColor` |        |
-| `setDialogRadius` |        |
-| `setDialogPosition` |        |
-| `setPadding` |        |
-| `setPrimaryColor` |        |
-| `isCancelable` |        |
-| `hideNegativeButton` |        |
-| `hidePositiveButton` |        |
-| `hideDescription` |        |
-| `hideTitle` |        |
-| `hideCloseIcon` |        |
-| `show()` |        |
+| `setNegativeButtonColor` |  set Negative Button Background Color  |  `String` Hex Color |
+| `setNegativeButtonRadius` |  set Negative Button Corner Radius |  `int` dp |
+| `setNegativeButtonBorderColor` |  set Negative Button Border Color | `String` Hex Color |
+| `setNegativeButtonBorderWidth` |   set Negative Button Border Width     |  `int` dp |
+| `setNegativeButtonTextColor` |    set Negative Button Text Color     |  `String` Hex Color |
+| `setNegativeButtonTextSize` |    set Negative Button Text Size    |   `int` sp |
+| `setNegativeButtonTextStyle` |   set Negative Button Text Style     | 'STYLE_BOLD', 'STYLE_ITALIC' etc See [Enums](#enums)  |
+| `setDialogBackgroundColor` |    Dialog Background Color     |  `String` Hex Color |
+| `setDialogRadius` |     Dialog Radius |  `int` dp |
+| `setDialogPosition` |     Dialog Position |  'POSITION_CENTER' See [Enums](#enums)  |
+| `setPadding` |   Dialog Padding |  `int` dp |
+| `setPrimaryColor` | Primary Color (Changes Major Colors)  |  `String` Hex Color |
+| `isCancelable` |    Dialog will be canceled if touched outside  | `boolean` |
+| `hideNegativeButton` |   Hide negative button  | `boolean` |
+| `hidePositiveButton` |  Hide positive button  | `boolean` |
+| `hideDescription` |  Hide description | `boolean` |
+| `hideTitle` |   Hide title  | `boolean` |
+| `hideCloseIcon` |   Hide close icon  | `boolean` |
+| `show()` |    Method to show dialog |   void   |
 
 
 
